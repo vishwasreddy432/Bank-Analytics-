@@ -74,7 +74,18 @@ Derived actionable insights on high-performing branches, customer behavior, and 
 - Conclusion & Reporting:
 Summarized findings showing stable growth, balanced transactions, and loan efficiency opportunities.
 Presented results as a comprehensive dashboard to support data-driven decision-making in the banking sector.
-## Concluaion:
+# Bank Analytics Excel Dashboard:
+<img width="1808" height="659" alt="Screenshot 2026-03-10 102334" src="https://github.com/user-attachments/assets/5b4d69ea-e935-4162-95b4-e60240ca74b8" />
+
+# Bank Analytics PowerBI Dashboard:
+<img width="1260" height="720" alt="Screenshot 2026-03-10 103115" src="https://github.com/user-attachments/assets/0a4ff2f7-26d2-4010-b96e-e1daae22c555" />
+<img width="1304" height="727" alt="Screenshot 2026-03-10 103433" src="https://github.com/user-attachments/assets/187b4b7b-4522-473e-81c0-3644ee4880e9" />
+
+# Bank Analytics Tableau Dashboard:
+<img width="1914" height="946" alt="Screenshot 2026-03-10 104007" src="https://github.com/user-attachments/assets/8a0bd83f-68e9-418e-a5e4-b602a549d86d" />
+<img width="1905" height="987" alt="Screenshot 2026-03-10 104230" src="https://github.com/user-attachments/assets/ee3a1b66-28fb-4395-9cca-2ce835b5c52d" />
+
+## Conclusion:
 The Bank Data Analytics Dashboard provides a clear view of financial performance across loan and credit–debit operations. It highlights strong home loan growth, balanced credit–debit ratios, and consistent customer engagement across key branches. Overall, the insights reveal a stable and growing banking ecosystem, enabling smarter, data-driven financial decisions.
 
 
